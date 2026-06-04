@@ -1,0 +1,118 @@
+.recipe-detail-container {
+  max-width: 850px;
+  margin: 50px auto;
+  background: #fffaf4;
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(255, 140, 0, 0.15);
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  transition: all 0.3s ease-in-out;
+}
+
+.recipe-detail-container:hover {
+  transform: scale(1.01);
+}
+
+.recipe-detail-container h2 {
+  text-align: center;
+  color: #e67e22;
+  font-size: 2rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.recipe-detail-img {
+  display: block;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin: 15px 0 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s;
+}
+
+.recipe-detail-img:hover {
+  transform: scale(1.03);
+}
+
+.section-title {
+  color: #d35400;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-top: 25px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-title::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #f39c12;
+  border-radius: 50%;
+}
+
+ul,
+ol {
+  margin-top: 10px;
+  margin-left: 25px;
+  line-height: 1.7;
+  color: #444;
+}
+
+p {
+  margin-top: 10px;
+  line-height: 1.8;
+  font-size: 1rem;
+  color: #555;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 25px;
+  text-decoration: none;
+  color: #e67e22;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+
+.back-link:hover {
+  color: #d35400;
+  text-decoration: underline;
+}
+
+/* Add gentle fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.recipe-detail-container {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .recipe-detail-container {
+    padding: 20px;
+  }
+
+  .recipe-detail-img {
+    height: 250px;
+  }
+
+  .recipe-detail-container h2 {
+    font-size: 1.7rem;
+  }
+}

@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #fffaf3;
+}
+
+.home {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.bg-img {
+  width: 80%;
+  max-width: 800px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.dashboard {
+  text-align: center;
+  padding: 60px;
+}

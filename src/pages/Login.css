@@ -1,0 +1,84 @@
+/* 🌄 Background and Center Layout */
+.login-page {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #ffcc80, #ffb74d);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 💳 Modern Card */
+.login-card {
+  background: white;
+  width: 380px;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+}
+
+/* 🧡 Title */
+.login-card h2 {
+  color: #e65100;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* 🧾 Input fields */
+.login-card input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+.login-card input:focus {
+  border-color: #ff9800;
+  outline: none;
+}
+
+/* 🔘 Button */
+.login-card button {
+  width: 100%;
+  background: #ff9800;
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s ease;
+}
+
+.login-card button:hover {
+  background: #e68900;
+}
+
+/* 💬 Register link */
+.signup-text {
+  margin-top: 15px;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.signup-text a {
+  color: #ff8c00;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}
